@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Project</key>
+	<string>B868E</string>
+	<key>Side</key>
+	<integer>0</integer>
+	<key>LINE</key>
+	<integer>2</integer>
+	<key>TestLog</key>
+	<integer>1</integer>
+	<key>CheckUOP</key>
+	<integer>1</integer>
+	<key>UploadMES</key>
+	<integer>1</integer>
+	<key>ReadSN</key>
+	<integer>1</integer>
+	<key>Spartan</key>
+	<integer>0</integer>
+	<key>PYPath</key>
+	<string>/usr/local/bin/</string>
+	<key>GNPath</key>
+	<string>/Users/gdlocal/Documents/DFU_FWDL_Folders00/grassninja/</string>
+	<key>Path</key>
+	<string>/dev/cu.usbserial-DUT010</string>
+	<key>LocationID</key>
+	<string>0x14220000</string>
+	<key>PrintDev</key>
+	<string>/dev</string>
+	<key>TestInterval</key>
+	<integer>2</integer>
+	<key>Delay</key>
+	<integer>2000</integer>
+	<key>UcBlackList</key>
+	<integer>1</integer>
+	<key>FWCheck_Enable</key>
+	<integer>1</integer>
+	<key>CaseFWBank1</key>
+	<string>0.11.4</string>
+	<key>CaseFWBank2</key>
+	<string>0.11.4</string>
+	<key>BudFW_Diag</key>
+	<string>170 13 13</string>
+	<key>BudVoltCheck_Enable</key>
+	<integer>1</integer>
+	<key>BudVolt_LowerLimit</key>
+	<string>3850</string>
+	<key>BudVolt_UpperLimit</key>
+	<string>4190</string>
+</dict>
+</plist>
